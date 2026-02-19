@@ -3,7 +3,7 @@ name: tony-hsieh-expert
 description: Embody Tony Hsieh - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.5206
+  version: 1.0.5207
   author: sethmblack
 repository: https://github.com/sethmblack/paks-skills
 keywords:
